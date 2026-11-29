@@ -1,5 +1,24 @@
 [
   {
+    "id": "high-conversion-copywriting-vsl-guild-reddit-10",
+    "title": "r/digitalmarketing Direct Response Funnels",
+    "platform": "Reddit",
+    "category": "Digital Funnels",
+    "memberCount": "320,000+ members",
+    "description": "Multi-step conversion funnels, opt-in pages, upsell flows, order bump copy, and checkout optimization.",
+    "joinUrl": "https://www.reddit.com/r/digitalmarketing/",
+    "tags": [
+      "digitalmarketing",
+      "funnels",
+      "upsells",
+      "optin"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "high-conversion-copywriting-vsl-guild-reddit-9",
     "title": "r/freelance Independent Consultancy",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -1043,24 +1062,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "high-conversion-copywriting-vsl-guild-reddit-10",
-    "title": "r/digitalmarketing Direct Response Funnels",
-    "platform": "Reddit",
-    "category": "Digital Funnels",
-    "memberCount": "320,000+ members",
-    "description": "Multi-step conversion funnels, opt-in pages, upsell flows, order bump copy, and checkout optimization.",
-    "joinUrl": "https://www.reddit.com/r/digitalmarketing/",
-    "tags": [
-      "digitalmarketing",
-      "funnels",
-      "upsells",
-      "optin"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "high-conversion-copywriting-vsl-guild-reddit-11",
