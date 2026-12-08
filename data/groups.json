@@ -1,5 +1,24 @@
 [
   {
+    "id": "high-conversion-copywriting-vsl-guild-reddit-15",
+    "title": "r/startups Pitch Decks & Messaging",
+    "platform": "Reddit",
+    "category": "Startups",
+    "memberCount": "1,850,000+ members",
+    "description": "Investor pitch deck narrative structure, one-sentence product pitches, and cold investor outreach emails.",
+    "joinUrl": "https://www.reddit.com/r/startups/",
+    "tags": [
+      "startups",
+      "pitchdecks",
+      "messaging",
+      "investors"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "high-conversion-copywriting-vsl-guild-reddit-14",
     "title": "r/selfpublish Non-Fiction Book Copy",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -1138,24 +1157,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "high-conversion-copywriting-vsl-guild-reddit-15",
-    "title": "r/startups Pitch Decks & Messaging",
-    "platform": "Reddit",
-    "category": "Startups",
-    "memberCount": "1,850,000+ members",
-    "description": "Investor pitch deck narrative structure, one-sentence product pitches, and cold investor outreach emails.",
-    "joinUrl": "https://www.reddit.com/r/startups/",
-    "tags": [
-      "startups",
-      "pitchdecks",
-      "messaging",
-      "investors"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "high-conversion-copywriting-vsl-guild-discord-17",
